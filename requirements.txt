@@ -1,0 +1,7 @@
+# Python 3.10 or later (https://www.python.org/downloads/).
+# External software: Jana2020 for Windows is required and must be installed separately.
+# Official download: https://jana.fzu.cz/download (registration/login required).
+# Jana2020 is not a Python package and cannot be installed using pip.
+
+# Python dependencies (install with: python -m pip install -r requirements.txt)
+openpyxl

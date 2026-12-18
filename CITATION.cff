@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ChiralBatchED: High-Throughput Absolute Structure Determination by 3D Electron Diffraction"
+type: software
+authors:
+  - family-names: "Jurado Sánchez"
+    given-names: "Jaime"
+    affiliation: "Spanish National Research Council (ICP-CSIC)"
+    email: "jaime.jurado@csic.es"
+version: "1"
+repository-code: "https://github.com/JaimeJurado/ChiralBatchED"
